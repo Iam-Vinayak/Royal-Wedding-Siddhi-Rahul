@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="royalBg" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#6B122B" />
+      <stop offset="55%" stop-color="#510B20" />
+      <stop offset="100%" stop-color="#260713" />
+    </radialGradient>
+    <linearGradient id="royalGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7E1A0" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#A67C1E" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#royalBg)" stroke="url(#royalGold)" stroke-width="2.5" />
+
+  
+  <circle cx="32" cy="33" r="23" fill="none" stroke="url(#royalGold)" stroke-width="1.2" stroke-opacity="0.75" />
+
+  
+  <path d="M24 17 L27.5 12.5 L32 16 L36.5 12.5 L40 17 Z" fill="url(#royalGold)" />
+  <circle cx="32" cy="11.2" r="1.4" fill="#F7E1A0" />
+
+  
+  <text x="32" y="40.5" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="20" font-weight="700" letter-spacing="0.5" fill="url(#royalGold)">
+    S&amp;R
+  </text>
+
+  
+  <polygon points="32,47.5 34.5,50 32,52.5 29.5,50" fill="url(#royalGold)" />
+</svg>
